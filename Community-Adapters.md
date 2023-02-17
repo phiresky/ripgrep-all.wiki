@@ -1,0 +1,1 @@
+If you create an adapter, add the config JSON object and ideally all the needed external code here.
