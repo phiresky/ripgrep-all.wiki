@@ -1,5 +1,11 @@
 Please see https://github.com/phiresky/ripgrep-all/issues/146 for the current state of the project
 
+## Configuration
+
+In addition to the command-line flags, you can configure rga via the config file. The config file is located in `~/.config/ripgrep-all/config.jsonc` or your OS-equivalent. The file is in the json-with-comments format (for reasons described [here](https://github.com/phiresky/ripgrep-all/issues/60#issuecomment-641136513)).
+
+
+If you edit the config file with an editor that supports json-schema you will get intellisense / autocomplete and error highlighting: ![20230525_16h09m49s_grim](https://github.com/phiresky/ripgrep-all/assets/2303841/c6e39657-a748-42c9-93b8-01d984f4dbe8)
 
 ## Custom adapters
 
@@ -26,7 +32,7 @@ For example, the integrated PDF-to-text adapter would look like the following in
     ]
 ```
 
-More info about the custom adapter config can be found on [docs.rs (CustomAdapterConfig)](https://docs.rs/ripgrep_all/latest/ripgrep_all/adapters/custom/struct.CustomAdapterConfig.html)
+More info about the custom adapter config can be found on [docs.rs (CustomAdapterConfig)](https://docs.rs/ripgrep_all/latest/ripgrep_all/adapters/custom/struct.CustomAdapterConfig.html).
 
 ## Integrated adapters vs custom adapters vs rg --pre
 
