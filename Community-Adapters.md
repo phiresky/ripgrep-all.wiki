@@ -1,5 +1,7 @@
 If you create an adapter, add the config JSON object and ideally all the needed external code here.
 
+TODO: Consistency: Probably adapters should be put in Discussions instead: https://github.com/phiresky/ripgrep-all/discussions/categories/show-your-adapter Then they can be voted on, commented on etc.
+
 ## gron
 
 The description of gron from its [homepage](https://github.com/tomnomnom/gron):
