@@ -11,7 +11,7 @@ If you edit the config file with an editor that supports json-schema you will ge
 
 Since version 1.0, you can specify custom adapters that invoke external preprocessing scripts in the config file.
 
-See *[Community Adapters](https://github.com/phiresky/ripgrep-all/wiki/Community-Adapters)* for a list of adapters that other people are using.
+See *[Community Adapters](https://github.com/phiresky/ripgrep-all/discussions/categories/show-your-adapter)* for a list of adapters that other people are using.
 
 For example, the integrated PDF-to-text adapter would look like the following in the config file:
 
