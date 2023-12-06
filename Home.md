@@ -34,6 +34,7 @@ For example, the integrated PDF-to-text adapter would look like the following in
     ]
 ```
 
+The name ought to consist of alphanumerical letters. 
 More info about the custom adapter config can be found on [docs.rs (CustomAdapterConfig)](https://docs.rs/ripgrep_all/latest/ripgrep_all/adapters/custom/struct.CustomAdapterConfig.html).
 
 ## Integrated adapters vs custom adapters vs rg --pre
