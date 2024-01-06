@@ -39,3 +39,29 @@ function rga-fzf
     open "$file"
 end
 ```
+
+## on Windows
+
+it's possible to do similar job using .bat file: 
+
+```bat
+@echo off
+setlocal
+
+set RG_PREFIX=rga --files-with-matches 
+set FZF_DEFAULT_COMMAND=%RG_PREFIX% %1 
+for /f  "delims=" %%i in ('fzf --sort --preview "rga --pretty --context 5 {q} {}" --phony -q %1 --bind "change:reload:%RG_PREFIX% {q}" --preview-window="70%:wrap"') do (
+    set FILE=%%i
+)
+
+if not "%FILE%" == "" (
+    echo Opening %FILE%
+    start "" "%FILE%"
+) else (
+    echo No file selected.
+)
+
+endlocal
+
+```
+put this script to rga-fzf.bat somewhere in your %PATH% 
