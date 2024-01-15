@@ -1,4 +1,9 @@
+> [!IMPORTANT]
+>
+> rga-fzf was added as a native component of rga in 0.10. The following information is outdated.
 
+
+--- 
 You can use rga interactively via fzf. Add the following to your ~/.{bash,zsh}rc:
 
 ```bash
